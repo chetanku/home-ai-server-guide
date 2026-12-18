@@ -207,7 +207,7 @@ mkdir -p ~/ai/mlx-community ~/ai/openwebui
 ls ~/ai
 ```
 
-You'll see: models openwebui
+You'll see: mlx-community openwebui
 
 <details>
 <summary>Explain step 12</summary>
