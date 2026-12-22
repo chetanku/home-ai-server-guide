@@ -6,8 +6,8 @@ It's the written guide for Video 1 of my local AI series on [TheChetanMethod](ht
 
 Watch the video and follow along:
 
-- YouTube: [TheChetanMethod](https://www.youtube.com/@thechetanmethod)
-- Instagram: [@thechetanmethod](https://www.instagram.com/thechetanmethod/)
+[![YouTube: TheChetanMethod](https://img.shields.io/badge/YouTube-TheChetanMethod-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@thechetanmethod)
+[![Instagram: @thechetanmethod](https://img.shields.io/badge/Instagram-@thechetanmethod-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thechetanmethod/)
 
 ## What you'll set up
 
