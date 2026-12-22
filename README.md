@@ -21,6 +21,8 @@ Watch the video and follow along:
 
 The guide uses three Qwen models from the `mlx-community` group on Hugging Face: Qwen4-35B-A3B (4-bit), Qwen3.8-27B (4-bit) and Qwen3-4B-Instruct-2507 (4-bit). Models live in `~/ai/models/mlx-community`, and Open WebUI keeps its data in `~/ai/openwebui`.
 
+To compare how fast different models are and how well they answer, I made a free tool called [Race](https://github.com/chetanku/race).
+
 ## How to read each step
 
 Each step says where you do it (the server, a browser on the server, a second Mac, a phone) and roughly how long it takes. The symbols mean:
