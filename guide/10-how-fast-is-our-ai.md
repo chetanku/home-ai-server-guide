@@ -38,6 +38,8 @@ tok/s means tokens per second. A token is about three quarters of a word, so 54 
 
 </details>
 
+Race is the tool I used to compare the models. It's free: https://github.com/chetanku/race
+
 ---
 
 [← Previous part](09-ai-on-every-device.md) · [All parts](../README.md#the-guide) · [Next part →](official-links.md)
