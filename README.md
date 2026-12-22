@@ -2,7 +2,12 @@
 
 This guide turns a Mac into a private AI server for your family. Everyone gets a ChatGPT-style chat page that runs on the Mac at home, and it works from phones and laptops anywhere through Tailscale. The models are free and run on your own Mac, so your chats are stored there and not with an AI company. (Web search in step 25 is optional. If you turn it on, the search terms go to the search provider.)
 
-It's the written guide for Video 1 of my local AI series on TheChetanMethod. I built it on an M5 Ultra Mac Studio, and the guide calls that machine the server (M5). You can follow it on your everyday Mac too. Steps that differ for an everyday Mac have a note telling you what to skip or change.
+It's the written guide for Video 1 of my local AI series on [TheChetanMethod](https://www.youtube.com/@thechetanmethod). I built it on an M5 Ultra Mac Studio, and the guide calls that machine the server (M5). You can follow it on your everyday Mac too. Steps that differ for an everyday Mac have a note telling you what to skip or change.
+
+Watch the video and follow along:
+
+- YouTube: [TheChetanMethod](https://www.youtube.com/@thechetanmethod)
+- Instagram: [@thechetanmethod](https://www.instagram.com/thechetanmethod/)
 
 ## What you'll set up
 
