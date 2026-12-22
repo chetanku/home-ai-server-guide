@@ -2,7 +2,7 @@
 
 *oMLX has a speed test built in. Same settings for every model so the numbers compare.*
 
-## Step 32 · oMLX Benchmark
+## Step 30 · oMLX Benchmark
 
 **Where:** Server (M5) · **Time:** about 10 min per model
 
@@ -26,7 +26,7 @@ You'll see: So it's loaded. Don't chat while the test runs.
 ⏳ **Run it twice; keep the second result**
 
 <details>
-<summary>Explain step 32</summary>
+<summary>Explain step 30</summary>
 
 **In plain words**
 

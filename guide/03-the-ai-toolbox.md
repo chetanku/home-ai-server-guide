@@ -203,11 +203,11 @@ Models and chat data in one place: one folder to back up.
 💻 **Make the folders**
 
 ```bash
-mkdir -p ~/ai/mlx-community ~/ai/openwebui
+mkdir -p ~/ai/models/mlx-community ~/ai/openwebui
 ls ~/ai
 ```
 
-You'll see: mlx-community openwebui
+You'll see: models openwebui
 
 <details>
 <summary>Explain step 12</summary>
@@ -218,7 +218,7 @@ You'll see: mlx-community openwebui
 
 **Each part**
 
-- `mkdir -p …`: Makes the two folders, and `~/ai` around them.
+- `mkdir -p …`: Makes `~/ai/models/mlx-community` for the models and `~/ai/openwebui` for chat data, plus any folders around them.
 
 - `ls ~/ai`: Lists what's inside, to check.
 
@@ -268,7 +268,7 @@ You'll see: Your Hugging Face user name.
 
 **In plain words**
 
-oMLX runs models but doesn't make them. They come from Hugging Face, a bit like an app store for models. The ones we use are free and need no account. In Part 7, hf saves them into `~/ai/mlx-community`, where oMLX finds them.
+oMLX runs models but doesn't make them. They come from Hugging Face, a bit like an app store for models. The ones we use are free and need no account. In Part 7, hf saves them into `~/ai/models/mlx-community`, where oMLX finds them.
 
 **Each part**
 

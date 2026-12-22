@@ -17,7 +17,7 @@ Each model has one job. Download all three at once, one Terminal tab each.
 💻 **Tab 1: the everyday model**
 
 ```bash
-hf download mlx-community/Qwen4-35B-A3B-4bit --local-dir ~/ai/mlx-community/Qwen4-35B-A3B-4bit
+hf download mlx-community/Qwen4-35B-A3B-4bit --local-dir ~/ai/models/mlx-community/Qwen4-35B-A3B-4bit
 ```
 
 You'll see: A progress bar.
@@ -25,7 +25,7 @@ You'll see: A progress bar.
 💻 **⌘T for a new tab. Tab 2: the thinker**
 
 ```bash
-hf download mlx-community/Qwen3.8-27B-4bit --local-dir ~/ai/mlx-community/Qwen3.8-27B-4bit
+hf download mlx-community/Qwen3.8-27B-4bit --local-dir ~/ai/models/mlx-community/Qwen3.8-27B-4bit
 ```
 
 You'll see: A second progress bar.
@@ -33,7 +33,7 @@ You'll see: A second progress bar.
 💻 **⌘T. Tab 3: the helper**
 
 ```bash
-hf download mlx-community/Qwen3-4B-Instruct-2507-4bit --local-dir ~/ai/mlx-community/Qwen3-4B-Instruct-2507-4bit
+hf download mlx-community/Qwen3-4B-Instruct-2507-4bit --local-dir ~/ai/models/mlx-community/Qwen3-4B-Instruct-2507-4bit
 ```
 
 You'll see: A third progress bar.
@@ -41,7 +41,7 @@ You'll see: A third progress bar.
 💻 **When all three finish, check the sizes**
 
 ```bash
-du -sh ~/ai/mlx-community/*
+du -sh ~/ai/models/mlx-community/*
 ```
 
 You'll see: One line per model, about the sizes in the table.
@@ -55,9 +55,9 @@ Each model is a folder of files. One tab per model keeps each progress bar clean
 
 **Each part**
 
-- `hf download mlx-community/… --local-dir …`: Downloads one model from Hugging Face into its own folder in ~/ai/mlx-community, where oMLX finds it.
+- `hf download mlx-community/… --local-dir …`: Downloads one model from Hugging Face into its own folder in ~/ai/models/mlx-community, where oMLX finds it.
 
-- `du -sh ~/ai/mlx-community/*`: Shows how much space each model takes.
+- `du -sh ~/ai/models/mlx-community/*`: Shows how much space each model takes.
 
 **Who is mlx-community?**
 

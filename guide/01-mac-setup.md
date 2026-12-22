@@ -1,14 +1,12 @@
 # Part 1: Mac Setup
 
-*Choices you make once, by hand, on a freshly wiped Mac.*
+*Choices you make once, by hand, when you first set up the Mac.*
 
 ## Step 01 · Setup Assistant
 
 **Where:** Server (M5) · **Time:** about 10 min
 
 > **⚠ SERVER CHOICES** On your everyday Mac: do this step, but **keep FileVault ON** and sign in with your normal Apple ID.
-
-The first screens after a wipe. A few of these choices matter for a server.
 
 🖱️ **Join your home Wi-Fi**
 
@@ -33,7 +31,7 @@ You'll see: Or use a separate Apple ID for the server, not your personal one.
 
 **In plain words**
 
-Setup Assistant is the welcome wizard macOS shows after a wipe. For a server, two choices matter: FileVault (disk encryption) stays off so the Mac can start by itself after a power cut, and the admin password goes into your password manager.
+Setup Assistant is the welcome wizard a new Mac shows the first time you turn it on. For a server, two choices matter: FileVault (disk encryption) stays off so the Mac can start by itself after a power cut, and the admin password goes into your password manager.
 
 **Is FileVault off unsafe?**
 

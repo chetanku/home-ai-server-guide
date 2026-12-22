@@ -73,7 +73,34 @@ That's the same text for every VPN. Check with “what is my IP”: it doesn't c
 
 ---
 
-## Step 27 · Publish only the chat page
+## Step 27 · Stop the server from dropping off
+
+**Where:** Any browser · **Time:** about 1 min
+
+> **⚠ SERVER ONLY** On your everyday Mac: **skip this step.** Key expiry off is for the always-on server only.
+
+Devices must sign in again every 180 days. Turn that off for the server only.
+
+🖱️ login.tailscale.com → **Machines** → tcm-ai → **⋯** → **Disable key expiry**
+
+You'll see: The expiry date is gone from tcm-ai's row.
+
+<details>
+<summary>Explain step 27</summary>
+
+**In plain words**
+
+If you skip this, the server drops off Tailscale about 180 days after you signed in, and the family's link stops working until someone signs in at the M5. The setting can't be switched off for the whole account, only per machine. Phones and laptops can keep it: they just ask you to sign in again.
+
+**Official links**
+
+- [Tailscale key expiry](https://tailscale.com/kb/1028/key-expiry)
+
+</details>
+
+---
+
+## Step 28 · Publish only the chat page
 
 **Where:** Server (M5) · **Time:** about 3 min
 
@@ -108,7 +135,7 @@ You'll see: https://tcm-ai.YOUR_TAILNET.ts.net (tailnet only)
 “tailnet only” means only your devices. Open the address: the login page, with a padlock.
 
 <details>
-<summary>Explain step 27</summary>
+<summary>Explain step 28</summary>
 
 **In plain words**
 
@@ -132,33 +159,6 @@ Certificate names go to a public log, so the address can be found. The page stil
 
 - [Tailscale Serve](https://tailscale.com/kb/1312/serve)
 - [Tailscale HTTPS certificates](https://tailscale.com/kb/1153/enabling-https)
-
-</details>
-
----
-
-## Step 28 · Stop the server from dropping off
-
-**Where:** Any browser · **Time:** about 1 min
-
-> **⚠ SERVER ONLY** On your everyday Mac: **skip this step.** Key expiry off is for the always-on server only.
-
-Devices must sign in again every 180 days. Turn that off for the server only.
-
-🖱️ login.tailscale.com → **Machines** → tcm-ai → **⋯** → **Disable key expiry**
-
-You'll see: The expiry date is gone from tcm-ai's row.
-
-<details>
-<summary>Explain step 28</summary>
-
-**In plain words**
-
-If you skip this, the server drops off Tailscale about 180 days after you signed in, and the family's link stops working until someone signs in at the M5. The setting can't be switched off for the whole account, only per machine. Phones and laptops can keep it: they just ask you to sign in again.
-
-**Official links**
-
-- [Tailscale key expiry](https://tailscale.com/kb/1028/key-expiry)
 
 </details>
 

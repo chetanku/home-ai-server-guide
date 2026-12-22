@@ -20,9 +20,9 @@ You'll see: github.com/jundot/omlx/releases. The newest release is at the top.
 
 You'll see: **Set up your local server**, with Port, Model Directory and API Key.
 
-🖱️ Model Directory: **Browse…** → `~/ai/mlx-community`. Leave Port at `8000`.
+🖱️ Model Directory: **Browse…** → `~/ai/models/mlx-community`. Leave Port at `8000`.
 
-You'll see: In the file picker press ⌘⇧G and type `~/ai/mlx-community`. Models come in Part 7.
+You'll see: In the file picker press ⌘⇧G and type `~/ai/models/mlx-community`. Models come in Part 7.
 
 🖱️ API Key: click **Generate a random key**. Copy it into your password manager as **oMLX main key**, then **Start Server**
 
